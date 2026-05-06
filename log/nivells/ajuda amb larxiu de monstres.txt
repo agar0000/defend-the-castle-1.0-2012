@@ -1,0 +1,9 @@
+vidamaxima,vida,velocitat,poder,nom clau (per la imatge, el so i els comandos),minim temps daparicio,
+
+maxim temps daparicio,recompensa(diners),recompensa(exp),monstres que apareixen a la primera ronda,
+
+monstres que es sumen cada cop que safegeixen monstres a la ronda,cada quantes rondes apareixen els monstres,
+
+x(si x es 0 es comportara com tots els monstres, sino, el monstre apareixera a la ronda numero x i prou),
+
+y(si y es 0 es comportara com tots els monstres, sino, el monstre nomes apareixera en les rondes que hauria d'apareixer pero no sacumulara
