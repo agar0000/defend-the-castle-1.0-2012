@@ -1,5 +1,5 @@
 # Defend the Castle 1.0 (2012-game)
-A small video game I created at the age of 16 using Python and Pygame.
+A small video game I created at the age of 16 using Python 2.7 and Pygame.
 
 ## What is this project
 This project was completed in 2012 as a way to practise and consolidate my early Python skills. It is preserved here in its original form (with the exception of the "BSO1.wav" music file, which was changed for licensing reasons, and the "x" file).
